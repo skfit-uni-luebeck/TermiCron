@@ -1,5 +1,9 @@
 # TermiCron Readme
 
+This repository has been archived, as the tool is no longer developed by the authors. We hope it may still be useful to you.
+
+---
+
 [![DOI](https://zenodo.org/badge/364859047.svg)](https://zenodo.org/badge/latestdoi/364859047)
 
 TermiCron is a system to synchronize terminology with metadata repositories (MDRs).
@@ -12,7 +16,7 @@ delegated to FHIR terminology tooling.
 This work is the subject of a paper submitted to MedInfo 2021:
 
 
-> Wiedekopf, J., Ulrich, H., Drenkhahn, C., Kock-Schoppenhauer, A., & Ingenerf, J. (in press). TermiCron – Bridging the Gap between FHIR Terminology Servers and Metadata Repositories. MedInfo 2021. 
+> Wiedekopf, J., Ulrich, H., Drenkhahn, C., Kock-Schoppenhauer, A., & Ingenerf, J. TermiCron – Bridging the Gap between FHIR Terminology Servers and Metadata Repositories. MedInfo 2021. Studies in Health Technology and Informatics (2022). doi:10.3233/SHTI220034
 
 ## Overview
 
